@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Intro */
+.intro {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #4a90e2;
+    color: white;
+    border-radius: 8px;
+}
+
+.intro h1 {
+    margin-bottom: 10px;
+}
+
+/* Sections */
+section {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #4a90e2;
+}
+
+/* Learning List */
+.learning ul {
+    margin-left: 20px;
+}
+
+.learning li {
+    margin-bottom: 8px;
+}
+
+/* Projects */
+.work .card {
+    background-color: #f0f4f8;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 6px;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+}
+
+.resume-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: #4a90e2;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.resume-btn:hover {
+    background-color: #357abd;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #222;
+    color: white;
+}
